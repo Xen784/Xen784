@@ -1,6 +1,6 @@
 # Hi, I'm Xanophone 👋
 
-I'm a Computer Engineering Technology graduate in New York, working in Tier 3 enterprise IT support at S&P Global (via Sky Systems) and building toward a software engineering role in financial services.
+I'm a Computer Engineering Technology graduate in New York, working in Tier 3 enterprise IT support at S&P Global and building toward a software engineering role in financial services.
 
 ## 🔧 Skills
 
