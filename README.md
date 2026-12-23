@@ -1,33 +1,24 @@
-## Hi there 👋
+# Hi, I'm Xanophone 👋
 
-# Hi, I'm Xanophone 👋  
+I'm a Computer Engineering Technology graduate in New York, working in Tier 3 enterprise IT support at S&P Global (via Sky Systems) and building toward a software engineering role in financial services.
 
-I'm a Computer Engineering Technology graduate passionate about building reliable, efficient, and well-designed systems.  
-I work across software and hardware—creating embedded solutions, debugging microcontrollers, writing clean code, and integrating real-world systems.
+## 🔧 Skills
 
-## 🔧 Technical Skills
-- **Languages:** Python, Java, C++, C (familiar)  
-- **Embedded & Hardware:** ARM, Arduino, sensor integration, microcontroller debugging  
-- **Systems & Tools:** Digital logic, control systems, LabVIEW (basic), Linux/Windows environments  
-- **Other:** Hardware/software integration, troubleshooting, workflow automation
+- **Languages:** Python, Java, C++, C (familiar), PowerShell scripts
+- **Software:** Object-oriented programming, data structures and algorithms, debugging, Git
+- **Systems:** Windows, Linux, Microsoft Intune, Entra ID
+- **Embedded:** Arduino, ARM, sensor integration
 
-## 🚀 What I Do
-- Build and debug embedded systems and low-level software  
-- Develop automation tools and technical workflows  
-- Design reliable solutions through structured testing and system analysis  
-- Manage technical and creative projects with an engineering mindset
+## 🚀 Projects
 
-## 📸 Outside of Engineering
-I run **Cliff Art Photography Inc.**, where I design data-driven workflow systems, optimize operations, and deliver high-quality visual projects while managing the full end-to-end process.
+- **Obstacle-Sensing Rover:** Arduino/C++ rover that uses an ultrasonic sensor to stop its motors near objects
+- **Coming next:** a stock loan and inventory simulator using made-up data
 
-## 🎯 Currently Working On
-- Strengthening my embedded systems and firmware development skills  
-- Expanding into cloud fundamentals (AWS Cloud Practitioner – in progress)  
-- Improving system reliability practices and hands-on engineering projects
+## 🎯 Currently Learning
 
-## 📫 Connect With Me
-**Email:** xanophone@gmail.com  
- 
----
+- Unit testing and CI/CD with GitHub Actions
+- AWS Cloud Practitioner (in progress)
 
-Thanks for visiting — feel free to explore my work or reach out!
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/xanophone-matthias) | xanophone@gmail.com
